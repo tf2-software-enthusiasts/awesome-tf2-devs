@@ -18,6 +18,7 @@ If you want to contribue, easiest way is to click pencil icon on github to make 
 - [Hud tools](#Hud-tools)
 - [Format parsers](#Format-parsers)
 - [Recording tools](#Recording-tools)
+- [Chat tools](#Chat-tools)
 
 ### Logs related
   * [Arie/logs_tf](https://github.com/Arie/logs_tf) - ruby - api wrapper for logs.tf
@@ -60,6 +61,9 @@ If you want to contribue, easiest way is to click pencil icon on github to make 
   * [quanticc/lawena-recording-tool](https://github.com/quanticc/lawena-recording-tool) - Java - Simple movie recording tool for Source Engine games
   * [advancedfx/advancedfx](https://github.com/advancedfx/advancedfx) - C++ - Advanced recording tools for Source Engine games
   * [Mark-Prime/Ryukbotv2](https://github.com/Mark-Prime/Ryukbotv2) - python - Automated tf2 clip recording/gathering
+
+### Chat tools
+  * [Repurify/tf2-chat-companion](https://github.com/Repurify/tf2-chat-companion) - rust - translates incoming TF2 chat to English, relays it to party chat; /commands, Morse code and shared-key encryption
 
 ### Datasets
 
